@@ -1,3 +1,5 @@
+
+
 cockpit-mailqueue
 ===
 
@@ -29,8 +31,8 @@ Add several emails to queue.
 
 ```php
 $mails = [
-    [$to1, $subject1, $message1],
-    [$to2, $subject2, $message2],
+    ['to' => $to1, 'subject' => $subject1, 'message' => $message1],
+    ['to' => $to2, 'subject' => $subject2, 'message' => $message2],
     ...
 ];
 cockpit("mailqueue")->addBulk($mails);
